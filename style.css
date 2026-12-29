@@ -601,3 +601,22 @@ a {
     display: none;
   }
 }
+.apk-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 13px 18px;
+  margin-bottom: 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff9800, #ff7b00);
+  color: #111827;
+  font-weight: 700;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.apk-btn:hover {
+  filter: brightness(1.06);
+}
